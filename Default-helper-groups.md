@@ -39,6 +39,9 @@ default_distance{"separationDistance": 10}
 ```JSON
 default_distance{"separationDistance": 5, "scaleToTps": true, "maximumScaledSeparationDistance": 20, "minimumScaleTpsRatio": 0.75}
 ```
+```JSON
+default_distance{"separationDistance": 8, "metric": "supremum", "weightY": 0.0}
+```
 </details>
 
 ## default_total_count
