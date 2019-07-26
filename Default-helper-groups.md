@@ -135,5 +135,5 @@ default_specific_type{"acceptedTypes": ["COW", "PIG", "SHEEP", "CHICKEN"]}
 ## default_same_type
 Group that requires members to be the same type as the centre.
 
-## default_chunk_group
+## default_chunk
 Group that requires members to be in the same chunk as the centre.
