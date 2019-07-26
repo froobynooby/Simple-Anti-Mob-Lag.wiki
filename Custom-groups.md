@@ -76,6 +76,7 @@ This group requires there to be four or more of ONE of cod, salmon or tropical f
     & default_type_count{"typedMinimumSize": {"VILLAGER": 2, "ZOMBIE": 1}}
     ^( default_specific_type{"acceptedTypes": ["VILLAGER", "IRON_GOLEM"]}
     & default_distance{"separationDistance": 20}
-    & default_type_count{"typedMinimumSize": {"IRON_GOLEM": 2}}
+    & default_type_count{"typedMinimumSize": {"IRON_GOLEM": 1}}
     )
 ```
+This group requires there to be two villagers and a zombie within 4 blocks of eachother, and also for there to be at least one iron golem within 20 blocks.
