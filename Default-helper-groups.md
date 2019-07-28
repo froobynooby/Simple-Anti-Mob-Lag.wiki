@@ -113,6 +113,27 @@ default_type_count{"typedMinimumSize": {"ENDERMAN": 20, "ENDERMITE": 1}, "scaleT
 ```
 </details>
 
+</details>
+
+## default_specific_centre_type
+Group that requires the centre to be of a specific type.
+
+<details>
+<summary>Arguments</summary>
+
+* `acceptedTypes` - the allowable types for the centre of the group
+  * type: `JsonArray` containing values of `String` type
+  * required: `true`
+</details>
+
+<details>
+<summary>Examples</summary>
+
+```JSON
+default_specific_centre_type{"acceptedTypes": ["COW", "PIG", "SHEEP", "CHICKEN"]}
+```
+</details>
+
 ## default_specific_type
 Group that requires members to be of a specific type.
 
