@@ -115,7 +115,7 @@ default_type_count{"typedMinimumSize": {"ENDERMAN": 20, "ENDERMITE": 1}, "scaleT
 
 </details>
 
-## default_specific_centre_type
+## default_specific_center_type
 Group that requires the centre to be of a specific type.
 
 <details>
