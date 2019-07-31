@@ -22,12 +22,12 @@ You can define custom groups in the `custom_groups.yml` file in the plugin's dir
 custom_group_name:
   definition: |-
     <group name>[group arguments]
-    <group operation name>[(] <group name>[group arguments]
-    [)]<group operation name>[(] <group name>[group arguments]
+    <group operation name>[(] <group name>[*][group arguments]
+    [)]<group operation>[(] <group name>[*][group arguments]
     .
     .
     .
-    [)]<group operation name> <group name>[group arguments]
+    [)]<group operation> <group name>[*][group arguments]
     [)]
   arguments:
     argument_1_name:
