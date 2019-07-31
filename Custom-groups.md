@@ -60,7 +60,7 @@ This group requires `count` many entities in one chunk. By default `count` is 20
 ```YAML
 fish_school:
   definition: |-
-    default_specific_centre_type{"acceptedTypes": ["COD", "SALMON", "TROPICAL_FISH"]}
+    default_specific_center_type{"acceptedTypes": ["COD", "SALMON", "TROPICAL_FISH"]}
     & default_same_type
     & default_distance{"separationDistance": 2}
     & default_total_count{"minimumSize": 4}
@@ -71,7 +71,7 @@ This group requires there to be four or more of ONE of cod, salmon or tropical f
 ```YAML
 1_14_iron_farm:
   definition: |-
-    default_specific_centre_type{"acceptedTypes": ["VILLAGER"]}
+    default_specific_center_type{"acceptedTypes": ["VILLAGER"]}
     & default_specific_type{"acceptedTypes": ["VILLAGER", "ZOMBIE"]}
     & default_distance{"separationDistance": 15}
     & default_type_count{"typedMinimumSize": {"VILLAGER": 2, "ZOMBIE": 1}}
