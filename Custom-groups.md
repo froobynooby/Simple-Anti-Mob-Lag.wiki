@@ -49,7 +49,7 @@ custom_group_name:
 ```
 Parts within <> braces are required whereas parts within [] braces are not. The way arguments work is quite simple: any occurrence of `%argument_name%` in the `[group arguments]` parts of the group's definition will be replaced verbatim for the value of that argument.
 
-The <group definition> can extend over multiple lines. You can use parentheses to make sure there's no ambiguity. All group operations use infix notation and are left associative, e.g. `a & b & c' is interpreted as `(a & b) & c`. The precedence of the operations is `&`, `^`, `|`. This means `a & b | c & d ^ e`, for example, is interpreted as `(a & b) | ((c & d) ^ e)`. All group modifiers act to their right and have lower precedence than any operator, so `!a ^ b` would be interpreted as `(!a) ^ b`.
+The <group definition> can extend over multiple lines. You can use parentheses to make sure there's no ambiguity. All group operations use infix notation and are left associative, e.g. `a & b & c` is interpreted as `(a & b) & c`. The precedence of the operations is `&`, `^`, `|`. This means `a & b | c & d ^ e`, for example, is interpreted as `(a & b) | ((c & d) ^ e)`. All group modifiers act to their right and have lower precedence than any operator, so `!a ^ b` would be interpreted as `(!a) ^ b`.
 
 ## Examples
 
