@@ -1,4 +1,4 @@
-It is possible to define custom entity groups by composing already existing groups in different ways. The way you compose two groups is by using _group operations_:
+It is possible to define custom entity groups by composing already existing groups in different ways. The way you make new groups from other groups is with _group operations_ and _group modifiers_:
 
 ## Group operations
 A group operation is a function that takes TWO groups as arguments and gives you another group as an output. There are three group operations that are built into the plugin, they are:
