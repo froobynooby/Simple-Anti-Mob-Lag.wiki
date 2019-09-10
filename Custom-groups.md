@@ -1,7 +1,7 @@
 It is possible to define custom entity groups by composing already existing groups in different ways. The way you compose two groups is by using _group operations_:
 
 ## Group operations
-A group operation is a function that takes two groups as arguments and gives you another group as an output. There are three group operations that are built into the plugin. They are as follows:
+A group operation is a function that takes TWO groups as arguments and gives you another group as an output. There are three group operations that are built into the plugin, they are:
 ### Conjunction '&'
 * An entity is a member only if it is a member of _both_ input groups.
 * A collection of entities is considered a group if it satisfies the conditions of _both_ input groups.
@@ -14,7 +14,21 @@ A group operation is a function that takes two groups as arguments and gives you
 * An entity is a member only if it is a member of _at least one_ of the input groups.
 * A collection of entities is considered a group if it contains a sub-collection that satisfies the conditions of _at least one_ of the input groups.
 
-These operations can act on any groups, but there are a special class of groups that can only be used to construct other groups. These are called helper groups (find a list of default helper groups [here](https://github.com/froobynooby/Simple-Anti-Mob-Lag/wiki/Default-helper-groups)).
+## Group modifiers
+A group modifier is a function which takes ONE group as an argument and gives you another group as an output. There are three group modifiers built into the plugin, they are:
+### Conditionalisation '*'
+* Any entity which would be a member of the input group will be a conditional member of the output group.
+* A collection of entities is considered a group if it satisfies the conditions of the input group.
+
+### Group status negation '!'
+* An entity is a member only if it is also a member of the input group.
+* A collection of entities is considered a group only if it does _not_ satisfy the conditions of the input group.
+
+### Membership negation '*'
+* An entity is considered a member only if it is _not_ a member of the input group.
+* A collection of entities is considered a group if it satisfies the conditions of the input group.
+
+These operations and modifiers can act on any groups, but there are a special class of groups that can only be used to construct other groups. These are called helper groups (find a list of default helper groups [here](https://github.com/froobynooby/Simple-Anti-Mob-Lag/wiki/Default-helper-groups)).
 
 ## Defining custom groups
 You can define custom groups in the `custom_groups.yml` file in the plugin's directory. Under the `group` section (or `helper` section if you want to define a custom helper group) use the following format:
