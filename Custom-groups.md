@@ -24,7 +24,7 @@ A group modifier is a function which takes ONE group as an argument and gives yo
 * An entity is a member only if it is also a member of the input group.
 * A collection of entities is considered a group only if it does _not_ satisfy the conditions of the input group.
 
-### Membership negation '*'
+### Membership negation '~'
 * An entity is considered a member only if it is _not_ a member of the input group.
 * A collection of entities is considered a group if it satisfies the conditions of the input group.
 
